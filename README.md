@@ -1,4 +1,4 @@
-# 📊 STOCK FRAUD DETECTOR
+# STOCK FRAUD DETECTOR
 ### Detect Pump-and-Dump Schemes & Manipulated Trading Screenshots
 
 A comprehensive AI-powered fraud detection platform that analyzes stock tickers for manipulation schemes and detects fake trading screenshots using advanced computer vision and NLP.
@@ -37,7 +37,7 @@ A comprehensive AI-powered fraud detection platform that analyzes stock tickers 
   - Detailed reasoning for risk scores
   - Historical analysis tracking
 
-### 🖼️ Image Detection Mode
+### Image Detection Mode
 - **Trading Screenshot Analysis**
   - Edited profit screenshots detection
   - Fake trading app interface detection
@@ -90,7 +90,7 @@ STOCK-FRAUD-DETECTOR/
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend
 - **Framework**: FastAPI (async Python web framework)
@@ -117,7 +117,7 @@ STOCK-FRAUD-DETECTOR/
 
 ---
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
 - Python 3.12+
@@ -174,7 +174,7 @@ npm run build
 
 ---
 
-## 🚀 Running the Project
+## Running the Project
 
 ### 1. Start the Backend Server
 
@@ -227,7 +227,7 @@ http://localhost:5173/
 
 ---
 
-## 🔌 API Endpoints
+## API Endpoints
 
 ### Root Endpoint
 ```
@@ -314,7 +314,7 @@ POST http://127.0.0.1:8000/analyze-image
 
 ---
 
-## 🎮 Usage Guide
+##  Usage Guide
 
 ### Stock Analysis Workflow
 
@@ -351,7 +351,7 @@ POST http://127.0.0.1:8000/analyze-image
 
 ---
 
-## 🧠 How It Works
+##  How It Works
 
 ### Stock Analysis Algorithm
 
@@ -404,7 +404,7 @@ POST http://127.0.0.1:8000/analyze-image
 
 ---
 
-## 🎨 Frontend Design System
+## Frontend Design System
 
 ### Color Palette
 ```
@@ -431,7 +431,7 @@ Danger: #f0483e (Red)
 
 ---
 
-## 📊 Database & Data Flow
+##  Database & Data Flow
 
 ```
 ┌─────────────┐
@@ -455,7 +455,7 @@ Danger: #f0483e (Red)
 
 ---
 
-## 🔐 Security Features
+##  Security Features
 
 - **CORS Enabled**: Frontend-backend communication allowed
 - **Input Validation**: File type and size checks
@@ -464,7 +464,7 @@ Danger: #f0483e (Red)
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Backend won't start
 ```bash
@@ -495,7 +495,7 @@ python -m uvicorn main:app --host 127.0.0.1 --port 8001
 
 ---
 
-## 📈 Performance Metrics
+##  Performance Metrics
 
 | Operation | Time | Notes |
 |-----------|------|-------|
@@ -506,7 +506,7 @@ python -m uvicorn main:app --host 127.0.0.1 --port 8001
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create feature branch (`git checkout -b feature/AmazingFeature`)
@@ -516,13 +516,13 @@ python -m uvicorn main:app --host 127.0.0.1 --port 8001
 
 ---
 
-## 📝 License
+## License
 
 This project is licensed under the MIT License - see LICENSE file for details.
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Ayush Gaur**
 - GitHub: [@ayushgaur475](https://github.com/ayushgaur475)
@@ -530,7 +530,7 @@ This project is licensed under the MIT License - see LICENSE file for details.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - YFinance for real-time stock data
 - scikit-learn for ML algorithms
@@ -549,7 +549,7 @@ For issues, questions, or suggestions:
 
 ---
 
-## 🗓️ Changelog
+## Changelog
 
 ### v1.0 (March 2026)
 - ✅ Stock analysis with pump-and-dump detection
